@@ -8,7 +8,7 @@ Impact: 3
 
 Description: Descendants of the Ender Dragon, Wither, and Phantoms, brothers and sisters of Enderians, Phantoms, and Blazeborns, these creatures are dragon-like and very powerful.
 
-## Powers (v1.0)
+### Powers (v1.0)
 - Burning Wrath
 - Fire Immunity
 - Hot Blooded
@@ -18,7 +18,7 @@ Description: Descendants of the Ender Dragon, Wither, and Phantoms, brothers and
 - Phasing
 - Night Vision
 
-## Weaknesses (v1.0)
+### Weaknesses (v1.0)
 - Water
 - Snowballs
 - Potions (some damage when drinking)

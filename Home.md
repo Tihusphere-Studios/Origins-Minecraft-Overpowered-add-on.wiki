@@ -14,6 +14,7 @@ DragonBorn
 
 ## Comming features -
 Waterpup / Mer-pup
+Owl
 
 ## Other projects -
 Blinding power

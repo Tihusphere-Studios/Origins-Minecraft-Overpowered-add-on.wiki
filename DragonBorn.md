@@ -17,3 +17,11 @@ Description: Descendants of the Ender Dragon, Wither, and Phantoms, brothers and
 - Natural Armour
 - Phasing
 - Night Vision
+
+## Weaknesses (v1.0)
+- Water
+- Snowballs
+- Potions (some damage when drinking)
+- Carnivore
+- No Shield
+- Hates Pumpkins (Can't see anyone who is wearing a jack-o-lantern)

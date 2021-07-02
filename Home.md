@@ -13,8 +13,8 @@ Tihusphere Studios is where we create these types of projects, more are comming 
 DragonBorn
 
 ## Comming features -
-Waterpup / Mer-pup
-Owl
+-Waterpup / Mer-pup
+-Owl
 
 ## Other projects -
 Blinding power

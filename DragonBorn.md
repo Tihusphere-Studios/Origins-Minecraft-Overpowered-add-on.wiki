@@ -1,5 +1,3 @@
-# DragonBorn
-
 ## Basic Information
 
 Icon: Dragon's Breath

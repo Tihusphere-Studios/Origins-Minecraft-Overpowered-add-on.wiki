@@ -4,7 +4,7 @@ Icon: Dragon's Breath
 
 Impact: 3
 
-Description: Descendants of the Ender Dragon, Wither, and Phantoms, brothers and sisters of Enderians, Phantoms, and Blazeborns, these creatures are dragon-like and very powerful.
+Description: They are a mix of the Ender Dragon, Blaze, Endermen, and Phantoms, brothers and sisters of Enderians, Phantoms, and Blazeborns, these creatures are dragon-like and very powerful.
 
 ### Powers (v1.0)
 - Burning Wrath

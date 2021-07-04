@@ -11,7 +11,7 @@ Tihusphere Studios is where we create these types of projects, more are comming 
 
 
 ## Current features -
-DragonBorn
+Hybrid
 
 ## Comming features -
 -Waterpup / Mer-pup
